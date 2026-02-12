@@ -1,6 +1,7 @@
 ---
 name: telegram-voice-to-voice-macos
 description: "Telegram voice-to-voice for macOS Apple Silicon: transcribe inbound .ogg voice notes with yap (Speech.framework) and reply with Telegram voice notes via say+ffmpeg. Not compatible with Linux/Windows."
+metadata: {"openclaw":{"os":["darwin"],"requires":{"bins":["yap","ffmpeg","say","defaults"]}}}
 ---
 
 # Telegram voice-to-voice (macOS Apple Silicon only)
@@ -52,6 +53,10 @@ Recommended approach:
 ## Transcription
 
 Default locale: **macOS system locale**.
+
+Optional env:
+
+- `YAP_LOCALE` — override the transcription locale (e.g. `it-IT`, `en-US`).
 
 Preferred:
 
