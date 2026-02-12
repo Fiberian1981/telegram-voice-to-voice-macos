@@ -5,6 +5,8 @@ description: "Telegram voice-to-voice for macOS Apple Silicon: transcribe inboun
 
 # Telegram voice-to-voice (macOS Apple Silicon only)
 
+This is an **OpenClaw skill**.
+
 ## Requirements
 
 - macOS on Apple Silicon.
