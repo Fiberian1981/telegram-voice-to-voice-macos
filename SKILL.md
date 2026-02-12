@@ -1,16 +1,20 @@
 ---
 name: telegram-voice-to-voice-macos
-description: "Telegram voice-to-voice workflow (macOS Apple Silicon only): handle incoming Telegram voice notes (.ogg), transcribe locally with yap (Speech.framework), generate a reply, and send back a Telegram voice note using local TTS (macOS say + ffmpeg). Also support /audio on and /audio off toggles with persistent per-user state. Use when you want voice-to-voice chat on Telegram without cloud transcription/TTS."
+description: "Telegram voice-to-voice workflow (macOS Apple Silicon only). Uses macOS-only tools (Speech.framework via yap + say) and will fail on non-macOS systems: handle inbound Telegram voice notes (.ogg), transcribe locally, generate a reply, and send back a Telegram voice note via local TTS (say + ffmpeg). Also supports /audio on and /audio off toggles with persistent per-user state."
 ---
 
-# Telegram voice-to-voice (macOS)
+# Telegram voice-to-voice (macOS Apple Silicon only)
 
 ## Requirements
 
-- macOS Tahoe on Apple Silicon (Macintosh Silicon).
+- macOS on Apple Silicon.
 - `yap` CLI available in `PATH` (Speech.framework transcription).
   - Project: https://github.com/finnvoor/yap (by finnvoor)
 - `ffmpeg` available in `PATH`.
+
+## Compatibility note (important)
+
+This skill is **macOS-only** (uses `say` + Speech.framework). The skill registry cannot enforce OS restrictions, so installing/running it on Linux/Windows will result in runtime failures.
 
 ## Persistent reply mode (voice vs text)
 
