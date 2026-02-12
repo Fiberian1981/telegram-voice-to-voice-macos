@@ -66,6 +66,8 @@ Helper script:
 
 ### Mode: voice (default)
 
+Voice default: **SYSTEM** (uses the current macOS system voice). You can override by passing a specific voice name to the helper script.
+
 1) Generate the reply text.
 2) Convert reply text to an OGG/Opus voice note using:
 
